@@ -1,0 +1,19 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Git Auto Commit",
+      "type": "shell",
+      "command": "python",
+      "args": [
+        "UTILS/01 - GIT AUTO COMMIT/git_auto_commit_push.py"
+      ],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "focus": true
+      },
+      "problemMatcher": []
+    }
+  ]
+}
